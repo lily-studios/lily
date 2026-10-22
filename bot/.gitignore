@@ -1,0 +1,174 @@
+# Rust build output
+target/
+.rust-analyzer-target/
+
+# Cargo backup files
+**/*.rs.bk
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Secrets
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+secret/
+credentials/
+
+# Logs
+*.log
+logs/
+log/
+
+# Runtime data
+tmp/
+temp/
+.cache/
+cache/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Coverage
+coverage/
+tarpaulin-report.html
+cobertura.xml
+lcov.info
+*.profraw
+*.profdata
+
+# Benchmark output
+criterion/
+
+# Rust analyzer
+.rust-analyzer/
+.rust-analyzer-target/
+
+# VS Code local files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# JetBrains
+.idea/
+*.iml
+
+# Zed
+.zed/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# macOS thumbnails
+._*
+
+# macOS filesystem metadata
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# Temporary editor files
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+
+# Vim
+Session.vim
+.netrwhist
+
+# Emacs
+\#*\#
+.\#*
+*~
+
+# Node artifacts if tooling is used
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python artifacts if helper scripts are used
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Generated archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Generated binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Local development files
+.local/
+local/
+scratch/
+sandbox/
+
+# Docker overrides
+docker-compose.override.yml
+compose.override.yml
+
+# Test artifacts
+test-results/
+tests/output/
+snapshots/.temp/
+
+# Profiling
+perf.data
+perf.data.old
+flamegraph.svg
+
+# Crash dumps
+core
+core.*
+*.dmp
+
+# Local configuration
+config.local.toml
+config.local.json
+settings.local.json
+settings.local.toml
+
+# Discord bot local state
+bot-data/
+runtime-data/
+sessions/
+
+# Keep Cargo lockfile committed for an application/bot
+!Cargo.lock
